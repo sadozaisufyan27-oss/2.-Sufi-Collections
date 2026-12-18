@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sufi Dresses | Bridal Collection</title>
+  <meta name="description" content="Explore Pakistani bridal dresses in beautiful colors and designs.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar text-center">
+    Welcome to Sufi Dress Online Store
+  </div>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand brand" href="home.html">Sufi Dresses</a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#collection">Bridal Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              <a class="nav-link" href="account.html">Account</a>
+
+          <li class="nav-item ms-lg-2">
+            <button type="button" class="pink-btn" id="cartButton">
+              My Cart (<span id="cartCount">0</span>)
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <p class="hero-label">ELEGANCE FOR YOUR SPECIAL DAY</p>
+          <h1>Beautiful Bridal Dresses for Every Bride</h1>
+          <p class="hero-text">
+            Discover traditional Pakistani bridal dresses, beautiful colors
+            and elegant designs at Sufi Dress Online Store.
+          </p>
+          <a href="#collection" class="pink-btn">Explore Collection</a>
+        </div>
+
+        <div class="col-lg-6">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq9yUeqpo5mIas9VuoUZnKg_9QZMcK5MdV21xqMmktRA&s=10"
+            alt="Elegant bridal outfit"
+            class="hero-image">
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <main class="container py-4" id="collection">
+
+    <div class="section-heading text-center">
+      <p class="hero-label">OUR COLLECTION</p>
+      <h2>Bridal Dress Collection</h2>
+      <p>Choose your favorite dress to see its picture, price and details.</p>
+    </div>
+
+    <div class="search-area">
+      <label for="searchInput" class="visually-hidden">Search bridal dresses</label>
+      <input type="search" id="searchInput" class="form-control"
+        placeholder="Search by dress name, color or design...">
+    </div>
+
+
+    <div class="row g-4" id="productList">
+
+      <!-- Dress 1 -->
+      <div class="col-6 col-lg-4 product" data-color="maroon" data-name="maroon bridal dress embroidered traditional">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7SbSwDrD-vloOXqgnN81DJMc7t-vYYLi4BQCp0M0Skw&s=10" alt="Maroon bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Maroon Bridal Dress</h3>
+            <p class="product-description">Traditional embroidered design</p>
+            <p class="product-price">Rs. 48,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal1" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal1" data-name="Maroon Bridal Dress" data-price="18500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 2 -->
+      <div class="col-6 col-lg-4 product" data-color="pink" data-name="pink gold bridal dress wedding embroidery">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV9EhksPRE82Cd3IS5lGK8NJH4mJqvdF8ofGaJjCucMQ&s=10" alt="Pink gold bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Pink Gold Bridal Dress</h3>
+            <p class="product-description">Elegant wedding design</p>
+            <p class="product-price">Rs. 62,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal2" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal2" data-name="Pink Gold Bridal Dress" data-price="22000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 3 -->
+      <div class="col-6 col-lg-4 product" data-color="red" data-name="red bridal lehenga traditional wedding">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPU4MW0GzLjVvekuQBEqGNKuNfL_CngT7j2wEROax3zQ&s=10" alt="Red bridal lehenga" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Red Bridal Lehenga</h3>
+            <p class="product-description">Classic embroidered bridal style</p>
+            <p class="product-price">Rs. 55,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal3" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal3" data-name="Red Bridal Lehenga" data-price="45000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 4 -->
+      <div class="col-6 col-lg-4 product" data-color="pink" data-name="pink bridal dress embroidered">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_-CfAugc8EFscgP05fkOUpBkwsRS9nHhdAknSEULi3g&s=10 "alt="Pink bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Pink Bridal Dress</h3>
+            <p class="product-description">Soft pink festive design</p>
+            <p class="product-price">Rs. 20,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal4" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal4" data-name="Pink Bridal Dress" data-price="20500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 5 -->
+      <div class="col-6 col-lg-4 product" data-color="maroon" data-name="maroon wedding dress bridal">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal5">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9EPqBdrPeR79bLSswYcn-AV-4PYjegWtzJZYE7MITXg&s=10" alt="Maroon wedding dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Maroon Wedding Dress</h3>
+            <p class="product-description">Traditional occasion wear</p>
+            <p class="product-price">Rs. 23,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal5" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal5" data-name="Maroon Wedding Dress" data-price="23500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 6 -->
+      <div class="col-6 col-lg-4 product" data-color="red" data-name="red traditional bridal dress">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-S_2gmJAzdXqcuFaNcKiRnD4EZeQFAbZuMhj6r-M2_w&s" alt="Traditional red bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Traditional Red Dress</h3>
+            <p class="product-description">Classic red bridal look</p>
+            <p class="product-price">Rs. 24,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal6" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal6" data-name="Traditional Red Dress" data-price="24000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 7 -->
+      <div class="col-6 col-lg-4 product" data-color="pink" data-name="elegant pink bridal wedding dress">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal7">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxu1uMOIJrse7if_6z0l8aB-SEjH_ryRfsBSximQMwhg&s=10" alt="Elegant pink bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Elegant Pink Bridal Dress</h3>
+            <p class="product-description">Elegant wedding collection</p>
+            <p class="product-price">Rs. 21,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal7" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal7" data-name="Elegant Pink Bridal Dress" data-price="21500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 8 -->
+      <div class="col-6 col-lg-4 product" data-color="gold" data-name="gold bridal lehenga embroidered">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal8">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQd9lfKf9n-Zski7tsg3X3fWkzs0nWAnjysGSMeXw32Q&s=10" alt="Gold bridal lehenga" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Gold Bridal Lehenga</h3>
+            <p class="product-description">Gold-toned embroidered formal wear</p>
+            <p class="product-price">Rs. 32,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal8" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal8" data-name="Gold Bridal Lehenga" data-price="32000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 9 -->
+      <div class="col-6 col-lg-4 product" data-color="white" data-name="white gold bridal maxi">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal9">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF8tndqn0S3UAQO_283qhn0kqe9_YPiATBdl4saVFZ1g&s=10" alt="White gold bridal maxi" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>White Gold Bridal Maxi</h3>
+            <p class="product-description">Graceful white and gold design</p>
+            <p class="product-price">Rs. 29,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal9" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal9" data-name="White Gold Bridal Maxi" data-price="29500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 10 -->
+      <div class="col-6 col-lg-4 product" data-color="green" data-name="green bridal lehenga wedding">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal10">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuWwFtGjneL03XqIC3sfABJjHmJNxj0MARTm3VgGcW2w&s=10" alt="Green bridal lehenga" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Green Bridal Lehenga</h3>
+            <p class="product-description">Rich green festive outfit</p>
+            <p class="product-price">Rs. 27,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal10" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal10" data-name="Green Bridal Lehenga" data-price="27500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 11 -->
+      <div class="col-6 col-lg-4 product" data-color="purple" data-name="purple bridal dress embroidery">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal11">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS92yQnALSoEDns2jHZAYZJNq3nmxXU4klEfcwNs5zw4w&s=10" alt="Purple bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Purple Bridal Dress</h3>
+            <p class="product-description">Elegant purple embroidered outfit</p>
+            <p class="product-price">Rs. 26,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal11" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal11" data-name="Purple Bridal Dress" data-price="26000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 12 -->
+      <div class="col-6 col-lg-4 product" data-color="red" data-name="red zardozi bridal maxi">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal12">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs91lCwFr7XXDPIL-rAcCJkvrEsIuopx2YIUX3tqqrTA&s=10" alt="Red zardozi bridal maxi" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Red Zardozi Bridal Maxi</h3>
+            <p class="product-description">Formal red maxi with ornate style</p>
+            <p class="product-price">Rs. 35,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal12" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal12" data-name="Red Zardozi Bridal Maxi" data-price="35000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 13 -->
+      <div class="col-6 col-lg-4 product" data-color="pink" data-name="dusty pink bridal lehenga">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal13">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrwck70E0qITw3pcYAgr_NN6IwLvhyzwxV9_SjJ1kiMw&s=10" alt="Dusty pink bridal lehenga" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Dusty Pink Bridal Lehenga</h3>
+            <p class="product-description">Soft dusty-pink wedding look</p>
+            <p class="product-price">Rs. 28,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal13" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal13" data-name="Dusty Pink Bridal Lehenga" data-price="28500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 14 -->
+      <div class="col-6 col-lg-4 product" data-color="gold" data-name="champagne gold bridal dress">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal14">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWq2YNfT-bg5itolPPKqXbQJ1eqKDU17g5qeLiUhjG6g&s=10" alt="Champagne gold bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Champagne Gold Bridal Dress</h3>
+            <p class="product-description">Soft champagne shade for celebrations</p>
+            <p class="product-price">Rs. 31,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal14" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal14" data-name="Champagne Gold Bridal Dress" data-price="31500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 15 -->
+      <div class="col-6 col-lg-4 product" data-color="green" data-name="emerald green bridal dress">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal15">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS21U_JtH5s9FA_ZyrER-mSqYHMpfNHq9RdNh_JZy8Txg&s=10" alt="Emerald green bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Emerald Green Bridal Dress</h3>
+            <p class="product-description">Deep green festive bridal outfit</p>
+            <p class="product-price">Rs. 34,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal15" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal15" data-name="Emerald Green Bridal Dress" data-price="34000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 16 -->
+      <div class="col-6 col-lg-4 product" data-color="maroon" data-name="maroon velvet bridal dress">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal16">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBnjXLrNAjOK3r81EbNby3ZvM0WeWO7dfevT7ddRjfaw&s=10" alt="Maroon velvet bridal dress" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Maroon Velvet Bridal Dress</h3>
+            <p class="product-description">Rich maroon occasion wear</p>
+            <p class="product-price">Rs. 36,500</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal16" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal16" data-name="Maroon Velvet Bridal Dress" data-price="36500">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 17 -->
+      <div class="col-6 col-lg-4 product" data-color="white" data-name="ivory bridal maxi">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal17">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST7rbh3C7gB9oNv5QI72e5Vpr5vZL-vn7_RTAQEu4t0g&s=10" alt="Ivory bridal maxi" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Ivory Bridal Maxi</h3>
+            <p class="product-description">Ivory formal dress with a soft finish</p>
+            <p class="product-price">Rs. 30,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal17" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal17" data-name="Ivory Bridal Maxi" data-price="30000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 18 -->
+      <div class="col-6 col-lg-4 product" data-color="purple" data-name="lavender bridal lehenga">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal18">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKuuthokpcC3HOHZw8q10Tra6AnZ-QSPc7NQgQoAWUHQ&s=10" alt="Lavender bridal lehenga" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Lavender Bridal Lehenga</h3>
+            <p class="product-description">Light lavender wedding outfit</p>
+            <p class="product-price">Rs. 27,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal18" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal18" data-name="Lavender Bridal Lehenga" data-price="27000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 19 -->
+      <div class="col-6 col-lg-4 product" data-color="pink" data-name="rose pink bridal maxi">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal19">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbG71vAIvWEa1sVZ54VFsOEjVwdqbJJ1weU3madnTNxg&s=10" alt="Rose pink bridal maxi" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Rose Pink Bridal Maxi</h3>
+            <p class="product-description">Rose-pink formal style</p>
+            <p class="product-price">Rs. 29,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal19" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal19" data-name="Rose Pink Bridal Maxi" data-price="29000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dress 20 -->
+      <div class="col-6 col-lg-4 product" data-color="red" data-name="classic red bridal gharara">
+        <article class="product-card">
+          <a href="dress-details.html?id=bridal20">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRrj39aUo5tg9EV-jep8DLEPt23jMMP95ggxLW_KlShg&s=10" alt="Classic red bridal gharara" class="product-image">
+          </a>
+          <div class="product-info">
+            <h3>Classic Red Bridal Gharara</h3>
+            <p class="product-description">Traditional red bridal ensemble</p>
+            <p class="product-price">Rs. 33,000</p>
+            <div class="product-actions">
+              <a href="dress-details.html?id=bridal20" class="pink-btn">View Details</a>
+              <button type="button" class="outline-btn add-to-cart" data-id="bridal20" data-name="Classic Red Bridal Gharara" data-price="33000">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <p id="noResults" class="text-center mt-4" hidden>
+      No matching dresses found. Try another search.
+    </p>
+  </main>
+  <div id="cartPopup" class="cart-popup">
+    <div class="cart-popup-content">
+        <button type="button" class="cart-close" id="closeCart">&times;</button>
+        <h2>My Shopping Cart</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total">
+            <strong>Total Amount:</strong>
+            <strong id="cartTotal">Rs. 0</strong>
+        </div>
+    </div>
+</div>
+
+  <footer id="contact">
+    <div class="container text-center">
+      <h2>Sufi Dress Online Store</h2>
+      <p>Have a question about a dress? Contact our store.</p>
+      <p>Email: Add your store email here</p>
+      <small>© 2026 Sufi Dress Online Store</small>
+    </div>
+  </footer>
+ 
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

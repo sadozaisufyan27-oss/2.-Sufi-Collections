@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Account | Sufi Dresses</title>
+    <link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-brand">
+            <h1>Sufi Dresses</h1>
+            <p>Discover Your Dream Bridal Dress</p>
+        </div>
+
+        <div id="accountSection">
+
+            <h2>Create Customer Account</h2>
+            <p>Enter your information to create your account</p>
+
+            <form id="accountForm">
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="mobile"
+                    placeholder="Mobile Number"
+                    required
+                >
+
+                
+                  <input
+                    type="text"
+                    id="city"
+                    placeholder="City"
+                    required
+                >
+
+                <textarea
+                    id="address"
+                    placeholder="Complete Delivery Address"
+                    required
+                ></textarea>
+
+                <button type="submit">Create Account</button>
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+<script src="js/account.js"></script>
+</body>
+</html>

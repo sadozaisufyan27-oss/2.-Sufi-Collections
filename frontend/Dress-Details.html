@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View bridal dress details and prices at Sufi Dresses.">
+
+  <title>Dress Details | Sufi Dresses</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="topbar text-center">
+    Welcome to Sufi Dress Online Store
+  </div>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand brand" href="home.html">
+        Sufi Dresses
+      </a>
+
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" class="outline-btn" id="cartButton">
+          Cart (<span id="cartCount">0</span>)
+        </button>
+
+        <a href="home.html#collection" class="pink-btn">
+          Back to Collection
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+
+    <div id="invalidDress" class="alert alert-warning" hidden>
+      Dress not found. Please select a dress from our collection.
+
+      <div class="mt-3">
+        <a href="home.html#collection" class="pink-btn">
+          View Collection
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4 align-items-center" id="dressDetails">
+
+      <div class="col-md-6">
+        <img
+          id="dressImage"
+          src=""
+          alt="Bridal dress"
+          class="hero-image w-100"
+          style="object-fit: cover;"
+        >
+      </div>
+
+      <div class="col-md-6">
+
+        <p class="hero-label">SUFI BRIDAL COLLECTION</p>
+
+        <h1 id="dressName">Bridal Dress</h1>
+
+        <h3 class="product-price" id="dressPrice">
+          Rs. 18,500
+        </h3>
+
+        <p id="dressDescription">
+          Discover this elegant bridal design for your special occasion.
+        </p>
+
+        <p>
+          <strong>Color:</strong>
+          <span id="dressColor">Maroon</span>
+        </p>
+
+        <p>
+          <strong>Product ID:</strong>
+          <span id="dressId">bridal1</span>
+        </p>
+
+        <label for="dressQuantity" class="form-label">
+          Quantity
+        </label>
+
+        <input
+          type="number"
+          id="dressQuantity"
+          class="form-control mb-3"
+          value="1"
+          min="1"
+          max="10"
+          step="1"
+          style="max-width: 120px;"
+        >
+
+        <div class="d-flex flex-wrap gap-2">
+
+          <button
+            type="button"
+            class="pink-btn"
+            id="detailAddToCart"
+          >
+            Add to Cart
+          </button>
+
+          <a href="home.html#collection" class="outline-btn">
+            Continue Shopping
+          </a>
+
+        </div>
+
+        <p
+          class="small mt-3"
+          id="cartMessage"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container text-center">
+      <h2>Sufi Dress Online Store</h2>
+      <small>© 2026 Sufi Dress Online Store</small>
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    // Dress information for all 20 products.
+    const dresses = {
+      bridal1: {
+        name: "Maroon Bridal Dress",
+        price: 48500,
+        color: "Maroon",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7SbSwDrD-vloOXqgnN81DJMc7t-vYYLi4BQCp0M0Skw&s=10",
+        description: "A traditional maroon bridal design for wedding celebrations."
+      },
+
+      bridal2: {
+        name: "Pink Gold Bridal Dress",
+        price: 62000,
+        color: "Pink and Gold",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV9EhksPRE82Cd3IS5lGK8NJH4mJqvdF8ofGaJjCucMQ&s=10",
+        description: "A graceful pink and gold inspired bridal design."
+      },
+
+      bridal3: {
+        name: "Red Bridal Lehenga",
+        price: 55000,
+        color: "Red",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPU4MW0GzLjVvekuQBEqGNKuNfL_CngT7j2wEROax3zQ&s=10",
+        description: "A classic red bridal style inspired by traditional wedding fashion."
+      },
+
+      bridal4: {
+        name: "Pink Bridal Dress",
+        price: 20500,
+        color: "Pink",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_-CfAugc8EFscgP05fkOUpBkwsRS9nHhdAknSEULi3g&s=10",
+        description: "A soft pink bridal design for special occasions."
+      },
+
+      bridal5: {
+        name: "Maroon Wedding Dress",
+        price: 23500,
+        color: "Maroon",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9EPqBdrPeR79bLSswYcn-AV-4PYjegWtzJZYE7MITXg&s=10",
+        description: "A rich maroon wedding look for traditional celebrations."
+      },
+
+      bridal6: {
+        name: "Traditional Red Dress",
+        price: 24000,
+        color: "Red",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-S_2gmJAzdXqcuFaNcKiRnD4EZeQFAbZuMhj6r-M2_w&s",
+        description: "A traditional red bridal-inspired outfit."
+      },
+
+      bridal7: {
+        name: "Elegant Pink Bridal Dress",
+        price: 21500,
+        color: "Pink",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxu1uMOIJrse7if_6z0l8aB-SEjH_ryRfsBSximQMwhg&s=10",
+        description: "An elegant pink design for wedding events."
+      },
+
+      bridal8: {
+        name: "Gold Bridal Lehenga",
+        price: 32000,
+        color: "Gold",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQd9lfKf9n-Zski7tsg3X3fWkzs0nWAnjysGSMeXw32Q&s=10",
+        description: "A gold-toned bridal look for festive occasions."
+      },
+
+      bridal9: {
+        name: "White Gold Bridal Maxi",
+        price: 29500,
+        color: "White and Gold",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF8tndqn0S3UAQO_283qhn0kqe9_YPiATBdl4saVFZ1g&s=10",
+        description: "An elegant white and gold inspired maxi design."
+      },
+
+      bridal10: {
+        name: "Green Bridal Lehenga",
+        price: 27500,
+        color: "Green",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuWwFtGjneL03XqIC3sfABJjHmJNxj0MARTm3VgGcW2w&s=10",
+        description: "A green bridal-inspired lehenga for celebrations."
+      },
+
+      bridal11: {
+        name: "Purple Bridal Dress",
+        price: 26000,
+        color: "Purple",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS92yQnALSoEDns2jHZAYZJNq3nmxXU4klEfcwNs5zw4w&s=10",
+        description: "A purple formal bridal design with a graceful appearance."
+      },
+
+      bridal12: {
+        name: "Red Zardozi Bridal Maxi",
+        price: 35000,
+        color: "Red",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs91lCwFr7XXDPIL-rAcCJkvrEsIuopx2YIUX3tqqrTA&s=10",
+        description: "A red bridal maxi inspired by traditional wedding fashion."
+      },
+
+      bridal13: {
+        name: "Dusty Pink Bridal Lehenga",
+        price: 28500,
+        color: "Dusty Pink",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrwck70E0qITw3pcYAgr_NN6IwLvhyzwxV9_SjJ1kiMw&s=10",
+        description: "A dusty pink bridal-inspired design with a soft look."
+      },
+
+      bridal14: {
+        name: "Champagne Gold Bridal Dress",
+        price: 31500,
+        color: "Champagne Gold",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWq2YNfT-bg5itolPPKqXbQJ1eqKDU17g5qeLiUhjG6g&s=10",
+        description: "A champagne gold inspired formal bridal design."
+      },
+
+      bridal15: {
+        name: "Emerald Green Bridal Dress",
+        price: 34000,
+        color: "Emerald Green",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS21U_JtH5s9FA_ZyrER-mSqYHMpfNHq9RdNh_JZy8Txg&s=10",
+        description: "A deep green bridal-inspired look for special occasions."
+      },
+
+      bridal16: {
+        name: "Maroon Velvet Bridal Dress",
+        price: 36500,
+        color: "Maroon",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBnjXLrNAjOK3r81EbNby3ZvM0WeWO7dfevT7ddRjfaw&s=10",
+        description: "A maroon velvet-inspired design with a traditional feel."
+      },
+
+      bridal17: {
+        name: "Ivory Bridal Maxi",
+        price: 30000,
+        color: "Ivory",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST7rbh3C7gB9oNv5QI72e5Vpr5vZL-vn7_RTAQEu4t0g&s=10",
+        description: "An ivory bridal maxi with an understated, elegant look."
+      },
+
+      bridal18: {
+        name: "Lavender Bridal Lehenga",
+        price: 27000,
+        color: "Lavender",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKuuthokpcC3HOHZw8q10Tra6AnZ-QSPc7NQgQoAWUHQ&s=10",
+        description: "A lavender bridal-inspired lehenga for festive occasions."
+      },
+
+      bridal19: {
+        name: "Rose Pink Bridal Maxi",
+        price: 29000,
+        color: "Rose Pink",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbG71vAIvWEa1sVZ54VFsOEjVwdqbJJ1weU3madnTNxg&s=10",
+        description: "A rose pink maxi design for wedding and formal events."
+      },
+
+      bridal20: {
+        name: "Classic Red Bridal Gharara",
+        price: 33000,
+        color: "Red",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRrj39aUo5tg9EV-jep8DLEPt23jMMP95ggxLW_KlShg&s=10",
+        description: "A classic red gharara-inspired bridal style."
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const requestedId = params.get("id") || "bridal1";
+    const dress = dresses[requestedId];
+
+    const detailsSection = document.getElementById("dressDetails");
+    const invalidMessage = document.getElementById("invalidDress");
+    const quantityInput = document.getElementById("dressQuantity");
+    const cartCount = document.getElementById("cartCount");
+    const cartMessage = document.getElementById("cartMessage");
+
+    function formatPrice(price) {
+      return "Rs. " + price.toLocaleString("en-PK");
+    }
+
+    function readCart() {
+      try {
+        const savedCart = JSON.parse(
+          localStorage.getItem("sufiCart") || "[]"
+        );
+
+        return Array.isArray(savedCart) ? savedCart : [];
+      } catch (error) {
+        return [];
+      }
+    }
+
+    function updateCartCount() {
+      const cart = readCart();
+
+      const totalItems = cart.reduce(function(total, item) {
+        return total + (Number(item.quantity) || 0);
+      }, 0);
+
+      cartCount.textContent = totalItems;
+    }
+
+    function saveCart(cart) {
+      localStorage.setItem("sufiCart", JSON.stringify(cart));
+      updateCartCount();
+    }
+
+    if (!dress) {
+      detailsSection.hidden = true;
+      invalidMessage.hidden = false;
+      document.title = "Dress Not Found | Sufi Dresses";
+    } else {
+      document.getElementById("dressImage").src = dress.image;
+      document.getElementById("dressImage").alt = dress.name;
+
+      document.getElementById("dressName").textContent = dress.name;
+      document.getElementById("dressPrice").textContent =
+        formatPrice(dress.price);
+
+      document.getElementById("dressDescription").textContent =
+        dress.description;
+
+      document.getElementById("dressColor").textContent = dress.color;
+      document.getElementById("dressId").textContent = requestedId;
+
+      document.title = dress.name + " | Sufi Dresses";
+
+      document.getElementById("detailAddToCart").addEventListener(
+        "click",
+        function() {
+          const quantity = Number(quantityInput.value);
+
+          if (
+            !Number.isInteger(quantity) ||
+            quantity < 1 ||
+            quantity > 10
+          ) {
+            cartMessage.textContent =
+              "Please select a quantity between 1 and 10.";
+            quantityInput.focus();
+            return;
+          }
+
+          const cart = readCart();
+
+          const existingItem = cart.find(function(item) {
+            return item.id === requestedId;
+          });
+
+          if (existingItem) {
+            const currentQuantity = Number(existingItem.quantity) || 0;
+
+            if (currentQuantity + quantity > 10) {
+              cartMessage.textContent =
+                "Maximum 10 of this dress can be added to the cart.";
+              return;
+            }
+
+            existingItem.quantity = currentQuantity + quantity;
+          } else {
+            cart.push({
+              id: requestedId,
+              name: dress.name,
+              price: dress.price,
+              quantity: quantity
+            });
+          }
+
+          saveCart(cart);
+
+          cartMessage.textContent =
+            dress.name + " added to your cart.";
+        }
+      );
+    }
+
+    document.getElementById("cartButton").addEventListener(
+      "click",
+      function() {
+        const cart = readCart();
+
+        if (cart.length === 0) {
+          alert("Your cart is empty.");
+          return;
+        }
+
+        let total = 0;
+        const lines = ["YOUR SUFI DRESS CART", ""];
+
+        cart.forEach(function(item) {
+          const quantity = Number(item.quantity) || 0;
+          const itemTotal = (Number(item.price) || 0) * quantity;
+
+          total += itemTotal;
+
+          lines.push(
+            (item.name || "Dress") + " x " + quantity,
+            formatPrice(itemTotal),
+            ""
+          );
+        });
+
+        lines.push("Total: " + formatPrice(total));
+
+        alert(lines.join("\n"));
+      }
+    );
+
+    updateCartCount();
+  </script>
+
+</body>
+</html>
